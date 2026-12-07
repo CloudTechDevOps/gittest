@@ -16,9 +16,9 @@ messages = [
 
 output = pipe(
     messages,
-    max_new_tokens=200,
+    max_new_tokens=400,
     do_sample=True,
-    temperature=0.7
+    temperature=0.9
 )
 
 print(output[0]["generated_text"][-1]["content"])
