@@ -16,7 +16,7 @@ messages = [
 
 output = pipe(
     messages,
-    max_new_tokens=600,
+    max_new_tokens=1000,
     do_sample=True,
     temperature=0.9,
     min_length=50
